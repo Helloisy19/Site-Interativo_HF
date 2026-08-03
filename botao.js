@@ -49,6 +49,6 @@ botaoSIM.addEventListener('click', criarConfete)
 const b = document.getElementById("sim");
 b.addEventListener('click', function(){
   setTimeout(function(){
-    window.location.href = 'file:///C:/Users/Usuario/Documents/Estudos/html-css/Site%20Presente/prox_pag.html';
+    window.location.href = 'https://helloisy19.github.io/pagina-de-intera-ao/';
   }, 2000);
 });
